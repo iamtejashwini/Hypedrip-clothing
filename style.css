@@ -493,24 +493,30 @@ footer .copyright {
   text-decoration: none;
 }
 /*single product page*/
-#MainImg{
-  width:50%;
-  padding: 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 
-
+#product, .single-pro-image{
+  width:100%;
+  margin-right: 30px;
+ 
 }
+#MainImg{
+  margin-top: 100px;
+  height: 900px;
+  object-fit: contain;
+}
+
 .small-img-group{
   display: flex;
   justify-content: space-between;
-  image-width: 12.5%;
+  width: 35%;
   margin-top: 10px;
-  margin-left: 10px;
-  padding-right: 10px;
-
-
+  margin-left: 45px;
+  
+}
+.small-img-col{
+  flex-basis:24%;
+  cursor: pointer;
+  ;
 }
 /* Responsive Styles */
 @media (max-width: 799px) {
