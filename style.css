@@ -801,7 +801,7 @@ footer .copyright {
     background-color: #d8d8d8;
 }
 }
-@media(min-width:678px){
+@media(max-width:1500px){
    #hero {
     background-size: 650px 1400px; 
    }
